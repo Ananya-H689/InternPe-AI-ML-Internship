@@ -51,23 +51,60 @@ Task-01-Diabetes-Prediction
 
 📁 Project Folder: Task-03-IPL-Score-Prediction
 
+## Task 04 - Breast Cancer Classification using Deep Learning
+
+- Dataset: Breast Cancer Wisconsin Dataset
+- Model: Artificial Neural Network (TensorFlow & Keras)
+- Test Accuracy: ~97–98%
+- Features:
+  - Data Collection & Processing
+  - Data Exploration
+  - Data Preprocessing
+  - Train-Test Split
+  - Feature Standardization
+  - Artificial Neural Network (ANN)
+  - Model Training
+  - Accuracy & Loss Visualization
+  - Model Evaluation
+  - Breast Cancer Prediction System
+
+📁 Project Folder: Task-04-Breast-Cancer-Classification
+
+
 ## Skills & Technologies
 
 - Python
 - Data Analysis
 - Data Cleaning
+- Data Preprocessing
 - Data Visualization
 - Machine Learning
+- Deep Learning
+- Artificial Neural Networks (ANN)
+- TensorFlow
+- Keras
 - NumPy
 - Pandas
 - Matplotlib
 - Seaborn
 - Scikit-Learn
 - Gradio
-- Google Collab.
+- Google Colab
 - Joblib
 - Random Forest
-- Machine Learning models 
+- Support Vector Machine (SVM)
+- Linear Regression
+- Neural Network
+- Model Evaluation
+- Feature Engineering
+
+  # Final Note
+
+From my first Machine Learning model to building Deep Learning applications, every project in this repository represents growth, curiosity, and countless hours of learning.
+Completing this internship is an important milestone, but it's only one chapter of a much longer journey.
+I'm excited to keep exploring Artificial Intelligence, solve real-world problems, and build technology that creates meaningful impact.
+
+Keep Learning. Keep Building. Keep Growing.
 
 ## Author
 Ananya Hebbar
