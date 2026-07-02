@@ -169,7 +169,7 @@ Task-04-Breast-Cancer-Classification/
 ├── accuracy_graph.png
 ├── loss_graph.png
 ├── prediction_output.png
-└── neural_network_model.h5
+└── breast_cancer_model.keras
 ```
 
 ---
