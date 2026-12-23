@@ -55,7 +55,7 @@ Task-01-Diabetes-Prediction
 
 - Dataset: Breast Cancer Wisconsin Dataset
 - Model: Artificial Neural Network (TensorFlow & Keras)
-- Test Accuracy: ~97–98%
+- Test Accuracy: 95.6%
 - Features:
   - Data Collection & Processing
   - Data Exploration
