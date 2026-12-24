@@ -114,13 +114,12 @@ Performance Metric:
 
 ### R² Score
 
-Initial Score:
+Average over 50 test splits (5-fold cross-validation, repeated 10 times):
 
-- ~0.60
+- R²: **0.64** (standard deviation 0.09)
+- Mean absolute error: about ₹1.33 lakh
 
-After optimization using multiple random states:
-
-- ~0.89
+> **Correction (Dec 2026):** an earlier version reported 0.89, the best of 1,000 random splits. The average is the fair score.
 
 ### 8. Price Prediction
 
@@ -144,7 +143,7 @@ Petrol
 
 Predicted Price:
 
-- Approximately ₹4.3 Lakhs
+- Approximately ₹4.4 Lakhs
 
 ---
 
@@ -224,7 +223,7 @@ Task-02-Car-Price-Prediction/
 
 ✅ Trained a Linear Regression model for price prediction
 
-✅ Achieved approximately 0.89 R² Score
+✅ Achieved an average R² of 0.64 in cross-validation
 
 ✅ Successfully predicted used car prices based on user inputs
 

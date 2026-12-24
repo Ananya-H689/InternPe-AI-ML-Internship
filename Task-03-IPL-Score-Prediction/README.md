@@ -67,7 +67,7 @@ Performed preprocessing to improve data quality before training.
 - Selected important input features
 - Encoded categorical variables
 - Prepared feature and target variables
-- Split dataset into training and testing sets
+- Split dataset into training and testing sets **by match**, so no match appears in both (this avoids data leakage)
 
 ---
 
@@ -108,7 +108,20 @@ Each model was evaluated using the following performance metrics:
 - Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
 
-These metrics were used to compare prediction accuracy and overall model performance.
+Results on matches the models never saw:
+
+| Model | Test RMSE (runs) | Test R² |
+|---|---|---|
+| Lasso Regression | 18.1 | 0.61 |
+| **Linear Regression** | **18.6** | **0.59** |
+| Support Vector Regression | 19.6 | 0.54 |
+| Random Forest | 20.4 | 0.50 |
+| Neural Network (MLP) | 22.4 | 0.40 |
+| Decision Tree | 25.2 | 0.24 |
+
+5-fold check by match: Linear Regression **17.8 runs**, Random Forest 20.1, always guessing the average 29.9.
+
+> **Correction (Dec 2026):** an earlier version split the data by ball and reported 7.8 runs for Random Forest. Balls of the same match share one final score, so the model had already seen the answers (data leakage). Splitting by match gives the fair result above.
 
 ---
 
@@ -116,7 +129,7 @@ These metrics were used to compare prediction accuracy and overall model perform
 
 After evaluating all regression models, their performances were compared using a visualization.
 
-The comparison showed that **Random Forest Regressor** achieved the best overall prediction performance and was selected as the final model for IPL score prediction.
+The two linear models generalised best, with Lasso slightly ahead on this split. **Linear Regression** was kept as the simpler final model; the tree-based models overfit the training matches.
 
 ---
 
@@ -144,6 +157,7 @@ The trained models were saved using **Joblib**, allowing them to be reused later
 
 Saved models include:
 
+- Linear Regression Model (final)
 - Decision Tree Model
 - Random Forest Model
 - Neural Network Model
@@ -166,11 +180,14 @@ Saved models include:
 
 ## Prediction Examples (Test Cases)
 
-![Prediction Example 1](prediction_output_1.png)
-
----
-
-![Prediction Example 2](prediction_output_2.png)
+| Match | Predicted | Actual |
+|---|---|---|
+| Delhi Daredevils vs Chennai Super Kings | 146 | 147 |
+| Mumbai Indians vs Kings XI Punjab | 192 | 176 |
+| Kings XI Punjab vs Rajasthan Royals | 184 | 185 |
+| Kolkata Knight Riders vs Chennai Super Kings | 167 | 172 |
+| Delhi Daredevils vs Mumbai Indians | 98 | 110 |
+| Kings XI Punjab vs Chennai Super Kings | 141 | 153 |
 
 ---
 
@@ -184,8 +201,7 @@ Task-03-IPL-Score-Prediction/
 ├── README.md
 ├── correlation_matrix.png
 ├── model_comparison.png
-├── prediction_output_1.png
-├── prediction_output_2.png
+├── linear_model.pkl
 ├── tree_model.pkl
 └── neural_nets_model.pkl
 ```
@@ -206,7 +222,7 @@ Task-03-IPL-Score-Prediction/
 
 ✅ Compared model performances visually
 
-✅ Selected **Random Forest Regressor** as the best-performing model
+✅ Selected **Linear Regression** as the final model, tested on unseen matches
 
 ✅ Successfully predicted IPL first innings scores for multiple test match scenarios.
 

@@ -22,7 +22,7 @@ Task-01-Diabetes-Prediction
 
 - Dataset: Quikr Car Dataset
 - Model: Linear Regression
-- R² Score: ~0.89
+- R² Score: 0.64 (cross-validated average)
 - Features:
   - Data Cleaning
   - Exploratory Data Analysis
@@ -36,8 +36,8 @@ Task-01-Diabetes-Prediction
 ## Task 03 - IPL First Innings Score Prediction using Machine Learning
 
 - Dataset: IPL Match Dataset
-- Model: Random Forest Regressor
-- Best Model Accuracy: Highest among all tested regression models
+- Model: Linear Regression (6 models compared on unseen matches; Lasso scored about the same)
+- RMSE: 17.8 runs in 5-fold cross-validation by match (guessing the average: 29.9)
 - Features:
   - Exploratory Data Analysis
   - Data Cleaning
