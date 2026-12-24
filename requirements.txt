@@ -1,0 +1,11 @@
+# Python 3.12 or 3.13
+notebook
+numpy
+pandas
+matplotlib
+seaborn
+joblib
+gradio
+tensorflow
+# the saved IPL models (.pkl) were made with this version
+scikit-learn==1.9.1

@@ -71,6 +71,15 @@ Task-01-Diabetes-Prediction
 📁 Project Folder: Task-04-Breast-Cancer-Classification
 
 
+## How to Run
+
+```
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Open the notebook inside any task folder and run all cells. In Google Colab, upload the CSV file from that folder first.
+
 ## Skills & Technologies
 
 - Python
